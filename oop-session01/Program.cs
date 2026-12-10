@@ -120,6 +120,9 @@ if (found != null)
 else
     Console.WriteLine("Shipment not found.");
 
+
+Console.WriteLine("####################################");
+
 Console.WriteLine("Struct");
 
 DeliveryAddress og= new DeliveryAddress("Cairo", "Tahrir Street", 15);

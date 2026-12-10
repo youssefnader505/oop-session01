@@ -57,7 +57,7 @@ namespace oop_session01
                 DeliveryFee = deliveryFee;   // private setter, allowed inside the class
             }
 
-            //Properties ya rab
+            //Properties
 
             // Read-only from outside
             public string TrackingCode => _trackingCode;
